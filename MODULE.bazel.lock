@@ -314,7 +314,7 @@
     "@@rules_rust+//crate_universe:extensions.bzl%crate": {
       "general": {
         "bzlTransitiveDigest": "SQC6Aox2nzP1UclkjWAvCBSDHvS4SasCZ3cMpIDagBM=",
-        "usagesDigest": "jtinGVuIiFTmdnJGYj9NzlfaKLY1g8mgvExJF2i4kiA=",
+        "usagesDigest": "nFs5jxNeEER68hrr/YCqOFfQxoYjHjBof9gCqYanw8o=",
         "recordedInputs": [
           "ENV:CARGO_BAZEL_DEBUG \\0",
           "ENV:CARGO_BAZEL_GENERATOR_SHA256 \\0",
@@ -337,9 +337,9 @@
           "REPO_MAPPING:rules_rust+,bazel_tools bazel_tools",
           "REPO_MAPPING:rules_rust+,rules_cc rules_cc+",
           "REPO_MAPPING:rules_rust+,rules_rust rules_rust+",
-          "FILE:@@//Cargo.lock 898eb426927d5c1e58cd6d2f3aabbec36a3f70cb647a2dcd4b06d340f61eca73",
+          "FILE:@@//Cargo.lock de8e8998d4ce18df6833bf8fe92ed2368449dbbdebdf00502497204fc797b584",
           "FILE:@@//Cargo.toml a0aaa2c2f548500dfe6bf3e43d451846a2a138492111af2c390853f5876831e8",
-          "FILE:@@//yatws/Cargo.toml c53195f771f7e474eb8008a7a169b83f47732f063900fa3b9055bb02326d87d8"
+          "FILE:@@//yatws/Cargo.toml 3da7b1894f00317fe3e792af4237dea394fcecb58dc3639e10f28258b06c25b5"
         ],
         "generatedRepoSpecs": {
           "crates": {
