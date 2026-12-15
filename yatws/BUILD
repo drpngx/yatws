@@ -49,35 +49,24 @@ _YATWS_SRCS = [
     "src/financial_advisor_manager.rs",
 ]
 
-_YATWS_PROC_MACRO_DEPS = [
-    "@crates//:async-trait",
-    "@crates//:bitmask-enum",
-]
-
 _YATWS_CORE_DEPS = [
     "@crates//:byteorder",
     "@crates//:chrono",
     "@crates//:chrono-tz",
-    "@crates//:csv",
-    "@crates//:crossbeam",
     "@crates//:crossbeam-channel",
     "@crates//:env_logger",
-    "@crates//:futures",
-    "@crates//:lazy_static",
     "@crates//:log",
     "@crates//:num_enum",
     "@crates//:num-traits",
     "@crates//:once_cell",
     "@crates//:parking_lot",
     "@crates//:quick-xml",
-    "@crates//:rust_decimal",
     "@crates//:serde",
     "@crates//:serde_json",
     "@crates//:socket2",
     "@crates//:suppaftp",
     "@crates//:thiserror",
     "@crates//:tokio",
-    "@crates//:uuid",
 ]
 
 _YATWS_TEST_DEPS = [
@@ -90,7 +79,6 @@ _YATWS_TEST_DEPS = [
 rust_library(
     name = "yatws",
     srcs = _YATWS_SRCS,
-    proc_macro_deps = _YATWS_PROC_MACRO_DEPS,
     crate_features = ["shortinv", "log-sql"],
     deps = _YATWS_CORE_DEPS + [
         "@crates//:rusqlite",
@@ -107,7 +95,6 @@ rust_test(
     name = "yatws_test_log_txt",
     srcs = _YATWS_SRCS,
     crate_root = "src/lib.rs",
-    proc_macro_deps = _YATWS_PROC_MACRO_DEPS,
     crate_features = ["shortinv", "log-txt"],
     deps = _YATWS_CORE_DEPS + _YATWS_TEST_DEPS,
 )
@@ -116,7 +103,6 @@ rust_test(
     name = "yatws_test_log_none",
     srcs = _YATWS_SRCS,
     crate_root = "src/lib.rs",
-    proc_macro_deps = _YATWS_PROC_MACRO_DEPS,
     crate_features = ["shortinv", "log-none"],
     deps = _YATWS_CORE_DEPS + _YATWS_TEST_DEPS,
 )

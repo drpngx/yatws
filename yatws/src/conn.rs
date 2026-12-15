@@ -86,7 +86,7 @@ impl MessageBroker {
     // Wrap before reaching `i32::MAX` (which TWS treats as UNSET_INTEGER) or negative values.
     self
       .next_req_id
-      .fetch_update(Ordering::Relaxed, Ordering::Relaxed, |cur| {
+      .try_update(Ordering::Relaxed, Ordering::Relaxed, |cur| {
         let next = if cur >= i32::MAX - 1 {
           START_REQUEST_ID
         } else {
